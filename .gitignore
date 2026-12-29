@@ -1,0 +1,25 @@
+# Local third-party references — never ship or commit
+/references/
+# Local build/output
+/bin/
+/obj/
+/build/
+/dist/
+/staging/
+/out/
+/artifacts/
+/tmp/
+/cache/
+**/bin/
+**/obj/
+*.log
+*.tmp
+# Editor/local configuration
+__pycache__/
+.vs/
+.idea/
+*.user
+*.suo
+.env
+.env.*
+!.env.example
